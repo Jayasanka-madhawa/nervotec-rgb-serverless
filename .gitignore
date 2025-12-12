@@ -1,0 +1,4 @@
+
+# Ignore large ML model weights
+ml_models/
+*.pt
